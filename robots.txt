@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miagkovsergei84-png.github.io/kelvane-iot-demo/sitemap.xml
